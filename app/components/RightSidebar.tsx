@@ -1391,7 +1391,7 @@ export default function RightSidebar({ guestName, guest, project, events, wishes
                     {/* Bottom Polaroid label */}
                     <div className="pt-2 text-center">
                       <span className="text-[11px] font-gaegu font-bold text-neutral-500 tracking-wider">
-                        Moment #${String(idx + 1).padStart(2, "0")}
+                        Moment #{String(idx + 1).padStart(2, "0")}
                       </span>
                     </div>
                   </motion.div>
